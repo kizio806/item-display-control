@@ -8,8 +8,8 @@ pluginManagement {
     }
 
     repositories {
-        gradlePluginPortal()
         mavenCentral()
+        gradlePluginPortal()
         maven { url = 'https://maven.neoforged.net/releases/' }
         maven { url = 'https://maven.fabricmc.net/' }
     }
