@@ -4,9 +4,6 @@ All notable changes to this project will be documented in this file.
 
 ## 1.0.0+mc26.3.x
 
-### Fixed
-- Prefer Maven Central for Gradle plugin dependencies before the Plugin Portal, avoiding release-readiness failures when the Portal lacks mirrored plugin artifacts.
-
 ### Added
 - **Synchronized Support Branch Parity**: Established mathematically minimal support branches covering Minecraft 1.20.0 through 26.3:
   - `main` (`1.0.0+mc26.3.x`): Minecraft 26.3+ (Java 25)
