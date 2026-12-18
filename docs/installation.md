@@ -6,7 +6,7 @@ Item Display Control is a client-side mod compatible with both Fabric and NeoFor
 
 ## ☕ System Requirements
 
-- **Minecraft Java Edition:** Supported versions include 1.21.9–1.21.11, 26.1.x, 26.2, and 26.3.
+- **Minecraft Java Edition:** Supported versions include 1.21.9–1.21.11, 26.1.x, 26.2, 26.3, and 26.4–26.4.1.
 - **Java Runtime:**
   - Minecraft 26.x: **Java 25** (bundled by modern launchers)
   - Minecraft 1.21.x: **Java 21**

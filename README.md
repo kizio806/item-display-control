@@ -90,7 +90,8 @@ We maintain dedicated branches and published releases for every major modern Min
 
 | Minecraft Line | Version Tag | Supported Game Versions | Mod Loaders | Java Baseline | Git Branch |
 | :--- | :---: | :--- | :--- | :---: | :--- |
-| **26.3** *(Latest)* | `v1.0.0+mc26.3.x` | **26.3** | Fabric 0.18.4+ (Fabric API 0.160.6+)<br>NeoForge 26.3.0.3-beta+ | **Java 25** | [`main`](https://github.com/kizio806/item-display-control) |
+| **26.4** *(MAIN)* | `v1.0.0+mc26.4.x` | **26.4**, **26.4.1** | Fabric 0.20.1+ (Fabric API 0.169.4+ / 0.170.0+)<br>NeoForge 26.4.0.34-beta+ / 26.4.1.0-beta+ | **Java 25** | [`main`](https://github.com/kizio806/item-display-control) |
+| **26.3** *(SUPPORT)* | `v1.0.0+mc26.3.x` | **26.3** | Fabric 0.18.4+ (Fabric API 0.160.6+)<br>NeoForge 26.3.0.3-beta+ | **Java 25** | [`support/26.3.x`](https://github.com/kizio806/item-display-control/tree/support/26.3.x) |
 | **26.2** | `v1.0.0+mc26.2.x` | **26.2** | Fabric 0.18.4+ (Fabric API 0.159.0+)<br>NeoForge 26.2.0.79+ | **Java 25** | [`support/26.2.x`](https://github.com/kizio806/item-display-control/tree/support/26.2.x) |
 | **26.1** | `v1.0.0+mc26.1.x` | **26.1**, **26.1.1**, **26.1.2** | Fabric 0.18.4+ (Fabric API 0.155.2+)<br>NeoForge 26.1.2.103+ | **Java 25** | [`support/26.1.x`](https://github.com/kizio806/item-display-control/tree/support/26.1.x) |
 | **1.21** | `v1.0.0+mc1.21.9-1.21.11` | **1.21.9**, **1.21.10**, **1.21.11** | Fabric 0.18.4+ (Fabric API 0.134.1+ / 0.138.4+ / 0.141.6+)<br>NeoForge 21.9.16+, 21.10.64+, 21.11.48+ | **Java 21** | [`support/1.21.9-1.21.11`](https://github.com/kizio806/item-display-control/tree/support/1.21.9-1.21.11) |
