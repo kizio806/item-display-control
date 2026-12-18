@@ -114,8 +114,8 @@ public final class NeoForgeSettingsScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(net.minecraft.client.gui.GuiGraphicsExtractor extractor, int mouseX, int mouseY, float partialTick) {
-        super.extractRenderState(extractor, mouseX, mouseY, partialTick);
+    public void extractRenderState(net.minecraft.client.gui.GuiGraphicsExtractor extractor) {
+        super.extractRenderState(extractor);
 
         int centerX = this.width / 2;
         extractor.centeredText(this.font, this.title, centerX, 20, 0xFFFFFF);

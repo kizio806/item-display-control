@@ -10,7 +10,8 @@ Item Display Control provides dedicated versioned artifacts across both loaders:
 
 | Minecraft Version | Release Line | Mod Version | Supported Loaders | Loader Requirements | Java Runtime |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **26.3** | `main` | **`1.0.0`** | **Fabric**<br>**NeoForge** | Fabric Loader >= 0.18.4 (Fabric API >= 0.160.6)<br>NeoForge >= 26.3.0.3-beta | **Java 25** |
+| **26.4 – 26.4.1** *(MAIN)* | `main` | **`1.0.0`** | **Fabric**<br>**NeoForge** | Fabric Loader >= 0.20.1 (Fabric API >= 0.169.4)<br>NeoForge >= 26.4.0.34-beta / 26.4.1.0-beta | **Java 25** |
+| **26.3** *(SUPPORT)* | `support/26.3.x` | **`1.0.0`** | **Fabric**<br>**NeoForge** | Fabric Loader >= 0.18.4 (Fabric API >= 0.160.6)<br>NeoForge >= 26.3.0.3-beta | **Java 25** |
 | **26.2** | `support/26.2.x` | **`1.0.0`** | **Fabric**<br>**NeoForge** | Fabric Loader >= 0.18.4 (Fabric API >= 0.159.0)<br>NeoForge >= 26.2.0.79 | **Java 25** |
 | **26.1 – 26.1.2** | `support/26.1.x` | **`1.0.0`** | **Fabric**<br>**NeoForge** | Fabric Loader >= 0.18.4 (Fabric API >= 0.155.2)<br>NeoForge >= 26.1.2.103 | **Java 25** |
 | **1.21.9 – 1.21.11** | `support/1.21.9-1.21.11` | **`1.0.0`** | **Fabric**<br>**NeoForge** | Fabric Loader >= 0.18.4 (Fabric API >= 0.134.1)<br>NeoForge 21.9.16 – 21.11.48 | **Java 21** |
