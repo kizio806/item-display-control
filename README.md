@@ -49,9 +49,9 @@ Item Display Control offers granular protection across all common Minecraft inse
 | Target Category | Default State | Bypass with Sneak | Adjacent Placement | Description & Use Case |
 | :--- | :---: | :---: | :---: | :--- |
 | **Item Frames & Glow Frames** | Protected | Yes | Yes | Prevents accidental rotation or item insertion on wall decor. |
-| **Armor Stands** | Protected | Yes | Yes | Stops accidental armor/weapon swapping when walking near display armor stands. |
+| **Armor Stands** | Protected | Yes | No | Stops accidental armor/weapon swapping when walking near display armor stands. |
 | **Flower Pots & Decorated Pots** | Protected | Yes | Yes | Blocks planting flowers, saplings, or dropping loot into decorated pots. |
-| **Chiseled Bookshelves & Shelves** | Protected | Yes | Yes | Blocks inserting enchanted books or items into book slots or modded shelves. |
+| **Chiseled Bookshelves** | Protected | Yes | Yes | Blocks inserting enchanted books or items into vanilla chiseled bookshelf slots. |
 | **Lecterns** | Protected | Yes | Yes | Prevents swapping or inserting books into podium lecterns. |
 | **Jukeboxes** | Protected | Yes | Yes | Blocks accidental music disc insertion during general interactions. |
 | **Campfires & Soul Campfires** | Protected | Yes | Yes | Prevents placing raw food items on active fires. |
@@ -152,7 +152,7 @@ blacklistItems=
 ## 🛠️ Building from Source
 
 ### Prerequisites
-- JDK 25 (for `main`, `support/26.2.x`, `support/26.1.x`), JDK 21 (for `support/1.21.9-1.21.11`, `support/1.21.0-1.21.8`, `support/1.20.5-1.20.6`), or JDK 17 (for `support/1.20.2-1.20.4`, `support/1.20.0-1.20.1`)
+- JDK 25 (for `main`, `support/26.3.x`, `support/26.2.x`, `support/26.1.x`), JDK 21 (for `support/1.21.9-1.21.11`, `support/1.21.0-1.21.8`, `support/1.20.5-1.20.6`), or JDK 17 (for `support/1.20.2-1.20.4`, `support/1.20.0-1.20.1`)
 - Git
 
 ### Build & Verification Commands
