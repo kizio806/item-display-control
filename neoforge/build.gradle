@@ -13,6 +13,7 @@ base {
 sourceSets {
     main {
         java.srcDirs += project(':common').sourceSets.main.java.srcDirs
+        java.srcDir project(':common').file('src/client/java')
         resources.srcDirs += project(':common').sourceSets.main.resources.srcDirs
     }
 }

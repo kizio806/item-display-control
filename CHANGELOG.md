@@ -33,10 +33,10 @@ All notable changes to this project will be documented in this file.
 - Comprehensive 9-step procedure for porting and adding new Minecraft versions documented in `docs/development.md`.
 - Contract tests for Fabric and NeoForge keybindings and status messaging.
 - In-game settings screen with one-click "Reset to Defaults" button for both Fabric and NeoForge.
-- Granular per-target placement protection for item frames, glow frames, armor stands, flower pots, decorated pots, chiseled bookshelves, shelf-like blocks, lecterns, jukeboxes, campfires, composters, and respawn anchors.
+- Granular per-target placement protection for vanilla item frames, glow frames, armor stands, flower pots, decorated pots, chiseled bookshelves, lecterns, jukeboxes, campfires, composters, and respawn anchors.
 - Global whitelist and blacklist item filters with delimiter support (commas, spaces, semicolons).
 - Sneak-to-bypass functionality allowing instant intentional interaction by holding sneak (`Shift`).
-- Adjacent block placement bypass automatically projecting and placing held blocks against the clicked adjacent container face.
+- Adjacent block placement bypass automatically projecting and placing held blocks against the clicked adjacent container face (for protected blocks and item frames).
 - Actionbar HUD status notifications localized across 10 languages (English, Polish, German, Spanish, French, Italian, Japanese, Portuguese, Russian, and Simplified Chinese).
 
 ### Changed
